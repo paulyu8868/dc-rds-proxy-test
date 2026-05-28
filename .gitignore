@@ -1,0 +1,19 @@
+# Terraform 상태 파일 (RDS 비밀번호 등 민감 정보 포함)
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/.terraform.lock.hcl
+
+# AWS 자격증명
+*.env
+.env*
+
+# 스크린샷 증거 자료 (별도 보관)
+evidence/
+
+# Claude Code 설정
+.claude/
+
+# 임시 파일
+*.tmp
+*.log
